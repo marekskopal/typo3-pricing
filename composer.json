@@ -39,7 +39,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "ms_pricing",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "Package": {
                 "providesPackages": {}
             }
