@@ -1,7 +1,7 @@
 {
     "name": "marekskopal/typo3-pricing",
     "type": "typo3-cms-extension",
-    "description": "Dynamic pricing comparison table for TYPO3 CMS",
+    "description": "Pricing - Dynamic pricing comparison table for TYPO3 CMS",
     "keywords": [
         "TYPO3",
         "pricing",
@@ -38,7 +38,11 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "ms_pricing"
+            "extension-key": "ms_pricing",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
         }
     },
     "config": {
